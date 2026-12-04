@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "tag": "data-v1",
-  "asset": "read-models-v1.tar.gz",
-  "sha256": "59022392196543f38ce0162fd1b729709db62cd13f6483e5da55cb0fa8cbc2fc"
+  "version": 3,
+  "tag": "data-v3",
+  "asset": "read-models-v3.tar.gz",
+  "sha256": "73fe4828ec5d5d26c773ce8df729a181c5d7f6628a9b22490c2de3929ab53e7a"
 }

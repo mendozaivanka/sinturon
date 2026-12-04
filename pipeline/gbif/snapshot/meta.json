@@ -1,6 +1,6 @@
 {
- "fetchedAt": "2026-11-01",
- "fetchedAtUtc": "2026-11-01T15:45:29+00:00",
+ "fetchedAt": "2026-12-04",
+ "fetchedAtUtc": "2026-12-04T09:30:55+00:00",
  "api": "https://api.gbif.org/v1/occurrence/search",
  "filters": {
   "hasCoordinate": "true",
@@ -19,29 +19,29 @@
    "group": "arabica",
    "taxonKey": 2895345,
    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2895345&hasCoordinate=true&hasGeospatialIssue=false&license=CC0_1_0&license=CC_BY_4_0",
-   "gbifCount": 7741,
-   "rows": 7741
+   "gbifCount": 7758,
+   "rows": 7758
   },
   {
    "group": "robusta",
    "taxonKey": 2895528,
    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2895528&hasCoordinate=true&hasGeospatialIssue=false&license=CC0_1_0&license=CC_BY_4_0",
-   "gbifCount": 4155,
-   "rows": 4155
+   "gbifCount": 4158,
+   "rows": 4158
   },
   {
    "group": "liberica",
    "taxonKey": 8524134,
    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=8524134&hasCoordinate=true&hasGeospatialIssue=false&license=CC0_1_0&license=CC_BY_4_0",
-   "gbifCount": 663,
-   "rows": 663
+   "gbifCount": 666,
+   "rows": 666
   }
  ],
  "rowsBySpecies": {
-  "arabica": 7741,
+  "arabica": 7758,
   "excelsa": 189,
-  "liberica": 474,
-  "robusta": 4155
+  "liberica": 477,
+  "robusta": 4158
  },
- "rows": 12559
+ "rows": 12582
 }
